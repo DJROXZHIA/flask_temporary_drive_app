@@ -1,0 +1,88 @@
+# -----------------------------
+# Python + Flask .gitignore
+# -----------------------------
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask instance folder (for configs, uploads, etc.)
+instance/
+*.db
+*.sqlite3
+
+# Environment & secrets
+.env
+*.env
+.env.*
+
+# Logs and debugging
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.pid
+*.seed
+*.cover
+.coverage
+coverage.xml
+htmlcov/
+nosetests.xml
+test-results/
+.tox/
+.cache/
+
+# Jupyter notebooks checkpoints (if you use notebooks)
+.ipynb_checkpoints
+
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swn
+*.bak
+
+# Build and packaging
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Profiling and testing
+.pytest_cache/
+.pybuilder/
+.pyre/
+mypy_cache/
+
+# Temporary files
+tmp/
+*.temp
+*.tmp
+*.out
+
+# SQLite or local data (if any)
+*.sqlite
+*.sqlite3
+
+# Flask socketio eventlet logs (if generated)
+*.sock
+
+# Node.js

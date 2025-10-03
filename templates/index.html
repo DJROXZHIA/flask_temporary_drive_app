@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block head %}
+    <title>Create Drive</title>  
+{% endblock %}
+
+
+{% block body %}
+    <h1>Create Drive</h1>
+    <form action="{{ url_for('create_drive')}}" method="post">
+        <input type="submit" value="Create Drive">
+    </form>
+    <form action="{{ url_for('join_room')}}" method="post">
+        <input type="text" name="code" placeholder="Enter Room Code" required>
+        <input type="submit" value="Join Room">
+    </form>
+
+    <br>
+
+{% endblock %}
